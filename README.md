@@ -1,2 +1,3 @@
-# churn-analytics-dashboard
-Customer churn analysis using Power BI
+# Telecom Customer Churn Analysis
+
+**Power BI Dashboard** | Customer Retention & Churn Insights
